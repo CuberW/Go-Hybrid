@@ -1,5 +1,9 @@
 # Hybrid Language: Development Plan
 
+## Contributor validation — Spike 5 allocation ceilings (2026-12-13)
+
+- At `bbb21844`, moving the sole over-budget sample from first to last in ten synthetic benchmem runs changed the reported allocations for E1–E3. The analyzer now reports maximum allocs/op per benchmark alongside median timings. Both regression tests pass, including a stable-count control. The historical measurements and thresholds are unchanged.
+
 ## Contributor validation — triage board target (2026-11-06)
 
 - Base `973453c5`: an offline `cmd_board` reproduction overwrote an unrelated issue that quoted the board marker and ranked first in search. Posting now validates the configured `board_issue` (940 for this repository), or requires one trusted exact-title/marker candidate from a complete search. Missing, closed, invalid and ambiguous targets fail before a write. Twelve offline tests pass; baseline produced 15 failed subtest assertions and three passing controls. No live GitHub writes or compiler tests were run; hosted CI, review and any bounty award remain pending.
